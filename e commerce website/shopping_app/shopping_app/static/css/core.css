@@ -1,0 +1,101 @@
+/* Custom Design System */
+:root {
+    --primary-color: #2563eb;
+    --secondary-color: #111827;
+    --text-muted: #6b7280;
+    --bg-light: #f8f9fa;
+    --transition: all 0.3s ease;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-light);
+    color: #1f2937;
+}
+
+/* Navbar Enhancements */
+.navbar {
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    padding: 1rem 0;
+}
+
+.navbar-brand {
+    letter-spacing: -1px;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=2070');
+    background-size: cover;
+    background-position: center;
+    height: 550px;
+    display: flex;
+    align-items: center;
+    color: white;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+/* Product Cards */
+.card {
+    border: none;
+    border-radius: 15px;
+    transition: var(--transition);
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.card-img-top {
+    object-fit: cover;
+    height: 250px;
+    transition: var(--transition);
+}
+
+.card:hover .card-img-top {
+    scale: 1.05;
+}
+
+.category-badge {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--primary-color);
+    border: none;
+    padding: 10px 25px;
+    font-weight: 600;
+}
+
+.btn-outline-primary {
+    border-radius: 8px;
+}
+
+/* Footer */
+footer {
+    background-color: var(--secondary-color);
+    color: #9ca3af;
+    padding: 80px 0 30px;
+}
+
+footer h4, footer h5 {
+    color: #fff;
+}
+
+footer a {
+    transition: var(--transition);
+}
+
+footer a:hover {
+    color: var(--primary-color) !important;
+}

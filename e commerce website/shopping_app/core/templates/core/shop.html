@@ -1,0 +1,144 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Premium Shop | NexusShop</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="{% static 'css/core.css' %}">
+    <link rel="stylesheet" href="{% static 'css/shop.css' %}">
+</head>
+<body class="bg-light">
+
+    <header class="shop-header">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold">Curated Collections</h1>
+            <p class="opacity-75">Quality meets aesthetics. Find your next favorite item.</p>
+        </div>
+    </header>
+
+    <div class="container mb-5">
+        <div class="row g-4">
+            
+            <aside class="col-lg-3">
+                <div class="filter-card p-4 sticky-top" style="top: 20px;">
+                    <h5 class="fw-bold mb-4">Refine Search</h5>
+                    
+                    <div class="mb-4">
+                        <label class="form-label fw-semibold">Categories</label>
+                        <div class="list-group list-group-flush">
+                            <a href="#" class="list-group-item list-group-item-action border-0 bg-transparent px-0 text-primary fw-bold">All Products</a>
+                            <a href="#" class="list-group-item list-group-item-action border-0 bg-transparent px-0">Tech Gadgets</a>
+                            <a href="#" class="list-group-item list-group-item-action border-0 bg-transparent px-0">Minimalist Fashion</a>
+                            <a href="#" class="list-group-item list-group-item-action border-0 bg-transparent px-0">Home Decor</a>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="form-label fw-semibold">Color Palette</label>
+                        <div class="d-flex gap-2">
+                            <div class="rounded-circle border" style="width: 25px; height: 25px; background: #000; cursor: pointer;"></div>
+                            <div class="rounded-circle border" style="width: 25px; height: 25px; background: #fff; cursor: pointer;"></div>
+                            <div class="rounded-circle border" style="width: 25px; height: 25px; background: #2563eb; cursor: pointer;"></div>
+                            <div class="rounded-circle border" style="width: 25px; height: 25px; background: #ef4444; cursor: pointer;"></div>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-dark w-100 rounded-pill py-2">Filter Results</button>
+                </div>
+            </aside>
+
+            <main class="col-lg-9">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <p class="mb-0 text-muted">Showing 1–12 of 48 results</p>
+                    <select class="form-select border-0 bg-white shadow-sm" style="width: auto; border-radius: 10px;">
+                        <option>Default Sorting</option>
+                        <option>Sort by Price: Low to High</option>
+                        <option>Sort by Popularity</option>
+                    </select>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-4 col-sm-6">
+                        <div class="product-card shadow-sm">
+                            <span class="badge-new">New</span>
+                            <div class="product-image-wrapper">
+                                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&q=80&w=800" class="w-100" alt="Product">
+                                <div class="hover-actions">
+                                    <a href="#" class="action-btn"><i class="fa-solid fa-cart-shopping"></i></a>
+                                    <a href="#" class="action-btn"><i class="fa-regular fa-heart"></i></a>
+                                    <a href="#" class="action-btn"><i class="fa-solid fa-magnifying-glass"></i></a>
+                                </div>
+                            </div>
+                            <div class="p-4 pt-0">
+                                <p class="text-muted small mb-1">Footwear</p>
+                                <h6 class="fw-bold mb-2">Nike Air Max Red Edition</h6>
+                                <div class="d-flex align-items-center gap-2">
+                                    <span class="fw-bold text-primary fs-5">$180.00</span>
+                                    <span class="text-muted text-decoration-line-through small">$240.00</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 col-sm-6">
+                        <div class="product-card shadow-sm">
+                            <div class="product-image-wrapper">
+                                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&q=80&w=800" class="w-100" alt="Product">
+                                <div class="hover-actions">
+                                    <a href="#" class="action-btn"><i class="fa-solid fa-cart-shopping"></i></a>
+                                    <a href="#" class="action-btn"><i class="fa-regular fa-heart"></i></a>
+                                    <a href="#" class="action-btn"><i class="fa-solid fa-magnifying-glass"></i></a>
+                                </div>
+                            </div>
+                            <div class="p-4 pt-0">
+                                <p class="text-muted small mb-1">Accessories</p>
+                                <h6 class="fw-bold mb-2">Modern White Wristwatch</h6>
+                                <div class="d-flex align-items-center gap-2">
+                                    <span class="fw-bold text-primary fs-5">$120.00</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 col-sm-6">
+                        <div class="product-card shadow-sm">
+                            <div class="product-image-wrapper">
+                                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&q=80&w=800" class="w-100" alt="Product">
+                                <div class="hover-actions">
+                                    <a href="#" class="action-btn"><i class="fa-solid fa-cart-shopping"></i></a>
+                                    <a href="#" class="action-btn"><i class="fa-regular fa-heart"></i></a>
+                                    <a href="#" class="action-btn"><i class="fa-solid fa-magnifying-glass"></i></a>
+                                </div>
+                            </div>
+                            <div class="p-4 pt-0">
+                                <p class="text-muted small mb-1">Electronics</p>
+                                <h6 class="fw-bold mb-2">Sony Noise Cancelling HD</h6>
+                                <div class="d-flex align-items-center gap-2">
+                                    <span class="fw-bold text-primary fs-5">$350.00</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    </div>
+                
+                <div class="mt-5 d-flex justify-content-center">
+                    <nav class="bg-white p-2 rounded-pill shadow-sm">
+                        <ul class="pagination mb-0 border-0">
+                            <li class="page-item"><a class="page-link rounded-circle border-0 text-dark" href="#"><i class="fa-solid fa-arrow-left"></i></a></li>
+                            <li class="page-item active"><a class="page-link rounded-circle border-0 mx-1" href="#">1</a></li>
+                            <li class="page-item"><a class="page-link rounded-circle border-0 mx-1 text-dark" href="#">2</a></li>
+                            <li class="page-item"><a class="page-link rounded-circle border-0 text-dark" href="#"><i class="fa-solid fa-arrow-right"></i></a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{% static 'js/core.js' %}"></script>
+</body>
+</html>
