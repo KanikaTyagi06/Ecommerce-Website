@@ -1,0 +1,77 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shop by Category | NexusShop</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="{% static 'css/category.css' %}">
+</head>
+<body>
+
+    <header class="category-header">
+        <div class="container">
+            <span class="text-primary fw-bold text-uppercase small tracking-widest">Collections</span>
+            <h1 class="display-4 fw-bold mt-2">Shop by Category</h1>
+            <p class="text-muted mx-auto" style="max-width: 600px;">
+                Explore our meticulously curated categories featuring the latest in global trends and timeless classics.
+            </p>
+        </div>
+    </header>
+
+    <div class="container my-5">
+        <div class="row g-4">
+            
+            <div class="col-lg-4 col-md-6">
+                <div class="category-card shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1490114538077-0a7f8cb49891?q=80&w=2070" alt="Men's Fashion">
+                    <div class="category-overlay">
+                        <h2 class="category-title">Men's Fashion</h2>
+                        <p class="category-count">120+ Products</p>
+                        <a href="#" class="explore-btn">Explore Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-8 col-md-6">
+                <div class="category-card shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1550009158-9ebf69173e03?q=80&w=2101" alt="Electronics">
+                    <div class="category-overlay">
+                        <h2 class="category-title">Tech & Smart Living</h2>
+                        <p class="category-count">85 Products</p>
+                        <a href="#" class="explore-btn">Explore Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-8 col-md-6">
+                <div class="category-card shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=2070" alt="Women's Fashion">
+                    <div class="category-overlay">
+                        <h2 class="category-title">Women's Collection</h2>
+                        <p class="category-count">240+ Products</p>
+                        <a href="#" class="explore-btn">Explore Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="category-card shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?q=80&w=2070" alt="Home Decor">
+                    <div class="category-overlay">
+                        <h2 class="category-title">Minimalist Home</h2>
+                        <p class="category-count">45 Products</p>
+                        <a href="#" class="explore-btn">Explore Now</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="{% static 'js/category.js' %}"></script>
+</body>
+</html>

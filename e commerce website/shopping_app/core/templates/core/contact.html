@@ -1,0 +1,89 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us | NexusShop</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="{% static 'css/contact.css' %}">
+</head>
+<body class="bg-light">
+
+    <section class="contact-hero text-center">
+        <div class="container">
+            <h1 class="display-3 fw-bold">Let's Get in Touch</h1>
+            <p class="lead opacity-75">Have a question? We're here to help you 24/7.</p>
+        </div>
+    </section>
+
+    <div class="container" style="margin-top: -50px;">
+        <div class="row g-4 justify-content-center">
+            <div class="col-md-4">
+                <div class="info-card p-4 text-center">
+                    <div class="icon-box mx-auto"><i class="fa-solid fa-phone"></i></div>
+                    <h5 class="fw-bold">Call Us</h5>
+                    <p class="text-muted">+1 (234) 567-890<br>Mon-Fri, 9am - 6pm</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="info-card p-4 text-center">
+                    <div class="icon-box mx-auto"><i class="fa-solid fa-envelope"></i></div>
+                    <h5 class="fw-bold">Email Us</h5>
+                    <p class="text-muted">support@nexusshop.com<br>info@nexusshop.com</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="info-card p-4 text-center">
+                    <div class="icon-box mx-auto"><i class="fa-solid fa-location-dot"></i></div>
+                    <h5 class="fw-bold">Visit Us</h5>
+                    <p class="text-muted">123 Commerce Blvd<br>New York, NY 10001</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-5 pt-5 align-items-center">
+            <div class="col-lg-6 mb-5">
+                <div class="contact-form-wrapper">
+                    <h2 class="fw-bold mb-4">Send a Message</h2>
+                    <form id="contactForm" method="POST">
+                        {% csrf_token %}
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label small fw-bold">Full Name</label>
+                                <input type="text" class="form-control" placeholder="John Doe" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label small fw-bold">Email Address</label>
+                                <input type="email" class="form-control" placeholder="john@example.com" required>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label small fw-bold">Subject</label>
+                                <input type="text" class="form-control" placeholder="How can we help?">
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label small fw-bold">Message</label>
+                                <textarea class="form-control" rows="5" placeholder="Tell us more..." required></textarea>
+                            </div>
+                            <div class="col-12 mt-4">
+                                <button type="submit" class="btn btn-primary btn-lg w-100 rounded-pill shadow">Send Message</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="col-lg-6 mb-5">
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m12!1m3!1d193595.15830869428!2d-74.119763973046!3d40.69766374874431!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY!5e0!3m2!1sen!2susa!4v1689123456789!5m2!1sen!2susa" 
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="{% static 'js/contact.js' %}"></script>
+</body>
+</html>

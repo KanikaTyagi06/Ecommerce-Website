@@ -1,0 +1,86 @@
+/* Category Page Specific Styles */
+.category-header {
+    background: #f8f9fa;
+    padding: 80px 0;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+.category-card {
+    position: relative;
+    height: 450px;
+    border-radius: 20px;
+    overflow: hidden;
+    border: none;
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+
+.category-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s ease;
+}
+
+/* The Dark Overlay */
+.category-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0) 40%, rgba(0,0,0,0.8) 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 30px;
+    color: white;
+    transition: background 0.3s ease;
+}
+
+.category-card:hover img {
+    transform: scale(1.1);
+}
+
+.category-card:hover .category-overlay {
+    background: linear-gradient(to bottom, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.8) 100%);
+}
+
+.category-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+    transform: translateY(10px);
+    transition: transform 0.4s ease;
+}
+
+.category-count {
+    font-size: 0.9rem;
+    opacity: 0.8;
+    margin-bottom: 15px;
+    transform: translateY(10px);
+    transition: transform 0.4s ease;
+}
+
+.explore-btn {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.4s ease;
+    border: 1px solid white;
+    padding: 8px 20px;
+    border-radius: 50px;
+    color: white;
+    text-decoration: none;
+    align-self: flex-start;
+}
+
+.category-card:hover .category-title,
+.category-card:hover .category-count {
+    transform: translateY(0);
+}
+
+.category-card:hover .explore-btn {
+    opacity: 1;
+    transform: translateY(0);
+}
